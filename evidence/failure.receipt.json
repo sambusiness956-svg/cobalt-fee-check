@@ -1,0 +1,112 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+    "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_e229059b9b8546f4a4d8d6d7",
+    "createdAt": "2026-12-25T21:24:47.898Z",
+    "imageId": "skills",
+    "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+    "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1",
+    "query": "maximum permitted cost gasLimit maxFeePerGas",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 10,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "maximum",
+              "phrase": false
+            },
+            {
+              "text": "permitted",
+              "phrase": false
+            },
+            {
+              "text": "cost",
+              "phrase": false
+            },
+            {
+              "text": "gaslimit",
+              "phrase": false
+            },
+            {
+              "text": "maxfeepergas",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-aa312a481c977c150150609916c71df40d5b54344e9faef0bf16701cd2eed1a2",
+      "hits": [
+        {
+          "objectId": "sha256-cb6d08f8955d62fc7604fadfcbd85f12e3e5ae92bf5daf3823d66c019d821049",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-bf677767567e5d995319eb079e2ac0f187dc96db6dcd113920729219d4608624"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-aa312a481c977c150150609916c71df40d5b54344e9faef0bf16701cd2eed1a2",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-cb6d08f8955d62fc7604fadfcbd85f12e3e5ae92bf5daf3823d66c019d821049",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-628bebb5b9c272813007652f85c12bb3e59d2a743d0410b00f406ba15851499e"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-cb6d08f8955d62fc7604fadfcbd85f12e3e5ae92bf5daf3823d66c019d821049",
+        "start": 0,
+        "end": 719
+      }
+    ]
+  }
+}

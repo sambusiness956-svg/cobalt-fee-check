@@ -1,0 +1,14 @@
+[
+  {
+    "id": "skills",
+    "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1",
+    "builtAt": "2026-12-25T21:24:47.345Z",
+    "pinMatches": true,
+    "stale": false,
+    "lastAutoRebuild": null
+  }
+]
+
+STDERR:
+
+EXIT=0

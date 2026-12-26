@@ -1,0 +1,28 @@
+{
+  "source": "https://ethereum.org/en/developers/docs/apis/json-rpc/#eth_gettransactionreceipt",
+  "source_kind": "official documentation example; not chain-verified; factual fields only",
+  "source_fields": {
+    "gasUsed": "0xb4c8",
+    "effectiveGasPrice": "0x5a9c688d4",
+    "status": "0x1",
+    "type": "0x2"
+  },
+  "normalized": {
+    "id": "ethereum-documentation-example",
+    "gas_used": "46280",
+    "effective_gas_price": "24323197140",
+    "status": "success",
+    "gas_unit": "gas",
+    "price_unit": "wei/gas",
+    "fee_unit": "wei",
+    "additional_mode": "unknown"
+  },
+  "result": {
+    "id": "ethereum-documentation-example",
+    "status": "success",
+    "execution_wei": "1125677563639200",
+    "complete": false,
+    "reason": "missing additional fee classification"
+  },
+  "independent_fraction_eth": "1407096954549/1250000000000000"
+}

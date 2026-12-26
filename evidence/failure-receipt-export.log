@@ -1,0 +1,5 @@
+{"ok":true,"action":"export","out":"<candidate-root>/replay-output/failure.receipt.json","redactedCaller":true}
+
+STDERR:
+
+EXIT=0

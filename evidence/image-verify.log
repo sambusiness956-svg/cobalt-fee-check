@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "format": "v5-knowledge-image",
+  "version": 5,
+  "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1",
+  "commitDigest": "sha256-0e0f64aa7fe55edd7e95351ff3da7a93bdb5bfd3b08ddcd2027da67aa3150006"
+}
+
+STDERR:
+
+EXIT=0

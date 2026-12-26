@@ -1,0 +1,113 @@
+{
+  "candidate_sha256": "54e3e8fbba67772711ad542133c071081c37d20a44fc676de238a3376bb85b9a",
+  "independent_valid_cases": 20000,
+  "matched": 20000,
+  "errors": [],
+  "adversarial": [
+    {
+      "case": "non-object",
+      "outcome": [
+        {
+          "id": null,
+          "complete": false,
+          "reason": "record must be an object"
+        }
+      ]
+    },
+    {
+      "case": "array",
+      "outcome": [
+        {
+          "id": null,
+          "complete": false,
+          "reason": "record must be an object"
+        }
+      ]
+    },
+    {
+      "case": "string",
+      "outcome": [
+        {
+          "id": null,
+          "complete": false,
+          "reason": "record must be an object"
+        }
+      ]
+    },
+    {
+      "case": "quote_not_object",
+      "outcome": [
+        {
+          "id": "TX-A",
+          "status": "success",
+          "execution_wei": "42000000000000",
+          "complete": true,
+          "total_wei": "48000000000000",
+          "native_ETH": "0.000048",
+          "fiat_reason": "quote must be an object"
+        }
+      ]
+    },
+    {
+      "case": "gas_bool",
+      "outcome": [
+        {
+          "id": "TX-A",
+          "complete": false,
+          "reason": "noncanonical unsigned integer"
+        }
+      ]
+    },
+    {
+      "case": "unknown_status",
+      "outcome": [
+        {
+          "id": "TX-A",
+          "complete": false,
+          "reason": "unknown status"
+        }
+      ]
+    },
+    {
+      "case": "unknown_fee",
+      "outcome": [
+        {
+          "id": "TX-A",
+          "status": "success",
+          "execution_wei": "42000000000000",
+          "complete": false,
+          "reason": "missing additional fee classification"
+        }
+      ]
+    },
+    {
+      "case": "quote_zero",
+      "outcome": [
+        {
+          "id": "TX-A",
+          "status": "success",
+          "execution_wei": "42000000000000",
+          "complete": true,
+          "total_wei": "48000000000000",
+          "native_ETH": "0.000048",
+          "fiat_reason": "nonpositive quote"
+        }
+      ]
+    },
+    {
+      "case": "quote_stale",
+      "outcome": [
+        {
+          "id": "TX-A",
+          "status": "success",
+          "execution_wei": "42000000000000",
+          "complete": true,
+          "total_wei": "48000000000000",
+          "native_ETH": "0.000048",
+          "fiat_reason": "stale quote (>3600 seconds)"
+        }
+      ]
+    }
+  ],
+  "seconds": 0.20780731300010302
+}

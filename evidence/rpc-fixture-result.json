@@ -1,0 +1,28 @@
+{
+  "declared_chain_id": 1,
+  "chain_membership_verified": false,
+  "network_access": false,
+  "receipts": [
+    {
+      "id": "0x0000000000000000000000000000000000000000000000000000000000000001",
+      "normalized": {
+        "id": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "status": "success",
+        "gas_unit": "gas",
+        "price_unit": "wei/gas",
+        "fee_unit": "wei",
+        "gas_used": "46280",
+        "effective_gas_price": "24323197140",
+        "additional_mode": "unknown"
+      },
+      "result": {
+        "id": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "status": "success",
+        "execution_wei": "1125677563639200",
+        "complete": false,
+        "reason": "missing additional fee classification"
+      }
+    }
+  ],
+  "input_sha256": "c9aaf882b61aa0fffbd4c379ab73fd54819acd1b4598aae9eb8ab1b82baa8ff8"
+}

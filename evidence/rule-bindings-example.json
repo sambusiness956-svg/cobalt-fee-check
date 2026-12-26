@@ -1,0 +1,149 @@
+[
+  {
+    "id": "TX-A",
+    "category": "full",
+    "result": {
+      "id": "TX-A",
+      "status": "success",
+      "execution_wei": "42000000000000",
+      "complete": true,
+      "total_wei": "48000000000000",
+      "native_ETH": "0.000048",
+      "usd": "0.120000"
+    },
+    "applicable_rules": [
+      {
+        "rule_id": "EXECUTION",
+        "topic": "failure",
+        "statement": "Actual execution uses gas used \u00d7 effective gas price, not the price cap.",
+        "expected_object": "sha256-cb6d08f8955d62fc7604fadfcbd85f12e3e5ae92bf5daf3823d66c019d821049",
+        "pack": {
+          "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+          "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+        },
+        "bundle_sha256": "sha256-0e5425c40f31b7e2201bccd1433b6b25c80c1a41fcef64a94a0e2275b1a90c19"
+      },
+      {
+        "rule_id": "FEE_COMPONENTS",
+        "topic": "fee",
+        "statement": "Declared separate same-denomination components can be summed; do not add a reported total again.",
+        "expected_object": "sha256-c784e7aef6f5b3773cecd027b81751b1da404f031e00a12e11a0381efbc9f2a4",
+        "pack": {
+          "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+          "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+        },
+        "bundle_sha256": "sha256-5873e64e297dd999a11b2eb5c4db620b0d37921cbab2842e6b93bcca9e60f62a"
+      },
+      {
+        "rule_id": "QUOTE_VALID",
+        "topic": "fee",
+        "statement": "Use a timely positive quote at or before execution when fiat valuation is supported.",
+        "expected_object": "sha256-c784e7aef6f5b3773cecd027b81751b1da404f031e00a12e11a0381efbc9f2a4",
+        "pack": {
+          "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+          "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+        },
+        "bundle_sha256": "sha256-5873e64e297dd999a11b2eb5c4db620b0d37921cbab2842e6b93bcca9e60f62a"
+      }
+    ],
+    "scope": "Mapped knowledge provenance only; official receipt replay and independent input/arithmetic checks remain separate.",
+    "unmapped_guard": false
+  },
+  {
+    "id": "TX-FAIL",
+    "category": "native_total",
+    "result": {
+      "id": "TX-FAIL",
+      "status": "failed",
+      "execution_wei": "42000000000000",
+      "complete": true,
+      "total_wei": "42000000000000",
+      "native_ETH": "0.000042"
+    },
+    "applicable_rules": [
+      {
+        "rule_id": "EXECUTION",
+        "topic": "failure",
+        "statement": "Actual execution uses gas used \u00d7 effective gas price, not the price cap.",
+        "expected_object": "sha256-cb6d08f8955d62fc7604fadfcbd85f12e3e5ae92bf5daf3823d66c019d821049",
+        "pack": {
+          "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+          "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+        },
+        "bundle_sha256": "sha256-0e5425c40f31b7e2201bccd1433b6b25c80c1a41fcef64a94a0e2275b1a90c19"
+      },
+      {
+        "rule_id": "FAILED",
+        "topic": "failure",
+        "statement": "A completed failed transaction can still incur an execution fee.",
+        "expected_object": "sha256-cb6d08f8955d62fc7604fadfcbd85f12e3e5ae92bf5daf3823d66c019d821049",
+        "pack": {
+          "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+          "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+        },
+        "bundle_sha256": "sha256-0e5425c40f31b7e2201bccd1433b6b25c80c1a41fcef64a94a0e2275b1a90c19"
+      },
+      {
+        "rule_id": "FEE_COMPONENTS",
+        "topic": "fee",
+        "statement": "Declared separate same-denomination components can be summed; do not add a reported total again.",
+        "expected_object": "sha256-c784e7aef6f5b3773cecd027b81751b1da404f031e00a12e11a0381efbc9f2a4",
+        "pack": {
+          "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+          "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+        },
+        "bundle_sha256": "sha256-5873e64e297dd999a11b2eb5c4db620b0d37921cbab2842e6b93bcca9e60f62a"
+      },
+      {
+        "rule_id": "QUOTE_ABSENT",
+        "topic": "procedure",
+        "statement": "Price observations are optional; without one, report native-unit arithmetic separately and withhold fiat.",
+        "expected_object": "sha256-943a0080ea99d3239cf435ef9e5d9bfd64d2645e7d8052a0047077c8ba934618",
+        "pack": {
+          "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+          "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+        },
+        "bundle_sha256": "sha256-2039838715e851aa7b8db56c06e4519ff60abdad925350195c2f3bbfc71495e2"
+      }
+    ],
+    "scope": "Mapped knowledge provenance only; official receipt replay and independent input/arithmetic checks remain separate.",
+    "unmapped_guard": false
+  },
+  {
+    "id": "TX-UNKNOWN",
+    "category": "native_subtotal",
+    "result": {
+      "id": "TX-UNKNOWN",
+      "status": "success",
+      "execution_wei": "1000",
+      "complete": false,
+      "reason": "missing additional fee classification"
+    },
+    "applicable_rules": [
+      {
+        "rule_id": "EXECUTION",
+        "topic": "failure",
+        "statement": "Actual execution uses gas used \u00d7 effective gas price, not the price cap.",
+        "expected_object": "sha256-cb6d08f8955d62fc7604fadfcbd85f12e3e5ae92bf5daf3823d66c019d821049",
+        "pack": {
+          "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+          "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+        },
+        "bundle_sha256": "sha256-0e5425c40f31b7e2201bccd1433b6b25c80c1a41fcef64a94a0e2275b1a90c19"
+      },
+      {
+        "rule_id": "FEE_UNKNOWN",
+        "topic": "fee",
+        "statement": "An unknown additional fee forbids an all-in total, even if execution arithmetic is exact.",
+        "expected_object": "sha256-c784e7aef6f5b3773cecd027b81751b1da404f031e00a12e11a0381efbc9f2a4",
+        "pack": {
+          "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+          "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+        },
+        "bundle_sha256": "sha256-5873e64e297dd999a11b2eb5c4db620b0d37921cbab2842e6b93bcca9e60f62a"
+      }
+    ],
+    "scope": "Mapped knowledge provenance only; official receipt replay and independent input/arithmetic checks remain separate.",
+    "unmapped_guard": false
+  }
+]

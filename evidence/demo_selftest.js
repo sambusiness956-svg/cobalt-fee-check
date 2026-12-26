@@ -1,0 +1,20 @@
+
+"use strict";
+const base={gas:"21000",price:"2000000000",extra:"6000000000000",mode:"separate",status:"success",quote:"2500",age:60,unit:"wei/gas"};
+const scenarios=[
+{name:"Complete",desc:"Known separate data fee, timely quote.",rule:"Sum same-denomination execution and separately declared data fees only.",patch:{}},
+{name:"Failed transaction",desc:"Execution failed but gas was used.",rule:"Failed execution is not free; receipt status does not erase the paid gas.",patch:{status:"failed",extra:"0"}},
+{name:"Unknown fee",desc:"The data source does not identify additional fees.",rule:"Missing is not zero. Publish the execution arithmetic but withhold the all-in charge.",patch:{mode:"unknown",extra:null}},
+{name:"Included fee",desc:"A reported fee is already included.",rule:"Do not add an included charge a second time; reject ambiguous extra fields.",patch:{mode:"included",extra:"6000000000000"}},
+{name:"Future quote",desc:"The price observation was recorded after the transaction.",rule:"Reject the later observation for contemporaneous USD valuation.",patch:{age:-120}},
+{name:"Stale quote",desc:"Quote is older than the demonstrator's one-hour maximum.",rule:"Keep the verified native amount but abstain from fiat valuation when price provenance is stale.",patch:{age:90000}},
+{name:"Wrong units",desc:"Price column says ETH/gas rather than wei/gas.",rule:"Do not multiply values that carry incompatible denominations.",patch:{unit:"ETH/gas"}},
+{name:"Zero quote",desc:"An invalid placeholder rather than a positive observed price.",rule:"Reject a nonpositive quote while retaining supported native-unit arithmetic.",patch:{quote:"0"}}
+];
+function fmt(n,scale){const s=n.toString().padStart(scale+1,"0");if(!scale)return s;const tail=s.slice(-scale).replace(/0+$/,"");return s.slice(0,-scale)+(tail?"."+tail:"")}
+function dec(s){const [a,b=""]=s.split(".");return [BigInt(a+b),b.length]}
+function assess(d){const execution=BigInt(d.gas)*BigInt(d.price);if(d.unit!=="wei/gas")return{state:"hold",why:"Incompatible units."};if(d.mode==="unknown")return{state:"hold",why:"All-in fee unknown; execution alone is "+fmt(execution,18)+" ETH."};if(d.mode==="included"&&d.extra!==null)return{state:"hold",why:"An included component may not be added again."};const total=execution+(d.mode==="separate"?BigInt(d.extra):0n);const native=fmt(total,18)+" ETH";let [q,z]=dec(d.quote);if(q<=0n||d.age<0||d.age>3600)return{state:"partial",native,why:q<=0n?"Nonpositive price.":d.age<0?"Future price; look-ahead rejected.":"Price too old."};return{state:"ok",native,usd:fmt(total*q,18+z),why:d.status==="failed"?"Execution failed; paid fee remains.":"Known components and timely positive price."}}
+function render(i){const s=scenarios[i],d={...base,...s.patch};document.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-pressed",j===i));document.querySelector("#scenario").textContent=s.desc;document.querySelector("#rule").textContent=s.rule;document.querySelector("#input").textContent=JSON.stringify(d,null,2);const naive=(Number(d.gas)*Number(d.price)+Number(d.extra||0))/1e18*Number(d.quote);document.querySelector("#naive").textContent="$"+naive.toFixed(6);document.querySelector("#naiveInfo").textContent="Always emits a number, ignores unit labels, whether fees are included, and quote chronology.";const y=assess(d),e=document.querySelector("#safe");e.textContent=y.state==="ok"?"$"+y.usd:y.state==="partial"?"USD withheld":"All-in figure withheld";e.className="big "+(y.state==="ok"?"green":"amber");document.querySelector("#native").textContent=y.native||"";document.querySelector("#safeInfo").textContent=y.why}
+const tests=[[0,"ok","0.12"],[1,"ok","0.105"],[2,"hold"],[3,"hold"],[4,"partial"],[5,"partial"],[6,"hold"],[7,"partial"]];
+for(const [i,state,usd] of tests){const a=assess({...base,...scenarios[i].patch});if(a.state!==state||(usd&&a.usd!==usd))throw new Error("Synthetic self-test "+i)}
+console.log("8/8 independent browser arithmetic fixtures PASS");

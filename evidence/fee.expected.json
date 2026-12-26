@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+    "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+  },
+  "query": "cobalt-fee-check effectiveGasPrice additional fee unknown",
+  "top_object": "sha256-c784e7aef6f5b3773cecd027b81751b1da404f031e00a12e11a0381efbc9f2a4"
+}

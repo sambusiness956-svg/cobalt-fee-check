@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "license": "Apache-2.0",
+  "overrides": [],
+  "confirmations": [],
+  "images": [
+    {
+      "scope": "skills",
+      "sha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+      "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1",
+      "bytes": 8445,
+      "chunks": 5,
+      "path": "<candidate-root>/replay-output/share/skills.v5"
+    }
+  ],
+  "findings": []
+}
+
+STDERR:
+
+EXIT=0

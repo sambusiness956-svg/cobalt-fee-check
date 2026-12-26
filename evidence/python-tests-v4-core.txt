@@ -1,0 +1,36 @@
+test_chain_context (test_eth_rpc_adapter.AdapterTests.test_chain_context) ... ok
+test_documented_fields (test_eth_rpc_adapter.AdapterTests.test_documented_fields) ... ok
+test_duplicate (test_eth_rpc_adapter.AdapterTests.test_duplicate) ... ok
+test_failed (test_eth_rpc_adapter.AdapterTests.test_failed) ... ok
+test_json_duplicate_keys (test_eth_rpc_adapter.AdapterTests.test_json_duplicate_keys) ... ok
+test_malformed_hash (test_eth_rpc_adapter.AdapterTests.test_malformed_hash) ... ok
+test_missing_fields (test_eth_rpc_adapter.AdapterTests.test_missing_fields) ... ok
+test_pending_or_error (test_eth_rpc_adapter.AdapterTests.test_pending_or_error) ... ok
+test_quantity_bad (test_eth_rpc_adapter.AdapterTests.test_quantity_bad) ... ok
+test_quantity_valid (test_eth_rpc_adapter.AdapterTests.test_quantity_valid) ... ok
+test_status_unsupported (test_eth_rpc_adapter.AdapterTests.test_status_unsupported) ... ok
+test_type_unsupported (test_eth_rpc_adapter.AdapterTests.test_type_unsupported) ... ok
+test_bad_rows (test_reconcile.FeeChecks.test_bad_rows) ... ok
+test_bad_units (test_reconcile.FeeChecks.test_bad_units) ... ok
+test_cli_duplicate_keys_fails_without_amounts (test_reconcile.FeeChecks.test_cli_duplicate_keys_fails_without_amounts) ... ok
+test_duplicates (test_reconcile.FeeChecks.test_duplicates) ... ok
+test_exact (test_reconcile.FeeChecks.test_exact) ... ok
+test_failure_cost (test_reconcile.FeeChecks.test_failure_cost) ... ok
+test_future (test_reconcile.FeeChecks.test_future) ... ok
+test_high_precision (test_reconcile.FeeChecks.test_high_precision) ... ok
+test_included (test_reconcile.FeeChecks.test_included) ... ok
+test_invalid_integer (test_reconcile.FeeChecks.test_invalid_integer) ... ok
+test_mismatch (test_reconcile.FeeChecks.test_mismatch) ... ok
+test_missing_additional (test_reconcile.FeeChecks.test_missing_additional) ... ok
+test_missing_status (test_reconcile.FeeChecks.test_missing_status) ... ok
+test_quote_types (test_reconcile.FeeChecks.test_quote_types) ... ok
+test_stale (test_reconcile.FeeChecks.test_stale) ... ok
+test_strict_json_nonstandard_constant_and_object (test_reconcile.FeeChecks.test_strict_json_nonstandard_constant_and_object) ... ok
+test_strict_json_top_and_nested_keys (test_reconcile.FeeChecks.test_strict_json_top_and_nested_keys) ... ok
+test_unknown (test_reconcile.FeeChecks.test_unknown) ... ok
+test_zero_quote (test_reconcile.FeeChecks.test_zero_quote) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.062s
+
+OK

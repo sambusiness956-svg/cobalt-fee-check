@@ -1,0 +1,137 @@
+{
+  "candidate_sha256": "ce697fa049b8ca9bbaf9f936e26bf8d781ce33ea82d51b8a82fe3e2f1dbf582c",
+  "cases": 8000,
+  "matching_decisions": 8000,
+  "unsafe_baseline_false_certainty_cases": 7000,
+  "details": [
+    {
+      "case": "known valid",
+      "expected": "full",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 0,
+      "mismatches": []
+    },
+    {
+      "case": "known failure still costs",
+      "expected": "full",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 0,
+      "mismatches": []
+    },
+    {
+      "case": "unknown extra",
+      "expected": "native_subtotal",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "wrong denomination",
+      "expected": "hold",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "inconsistent declared total",
+      "expected": "hold",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "missing separate fee",
+      "expected": "hold",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "duplicate-included charge",
+      "expected": "hold",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "unknown status",
+      "expected": "hold",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "invalid canonical quantity",
+      "expected": "hold",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "future quote",
+      "expected": "native_total",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "stale quote",
+      "expected": "native_total",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "zero quote",
+      "expected": "native_total",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "missing quote",
+      "expected": "native_total",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "malformed quote",
+      "expected": "native_total",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "unknown gas quantity",
+      "expected": "hold",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    },
+    {
+      "case": "malformed row",
+      "expected": "hold",
+      "n": 500,
+      "correct": 500,
+      "unsafe_always_number_wrong": 500,
+      "mismatches": []
+    }
+  ],
+  "limitations": "Synthetic predeclared balanced categories, no real-world frequencies or competitor claims. Baseline intentionally always emits a number; illustration only."
+}

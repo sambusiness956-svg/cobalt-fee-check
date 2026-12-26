@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+    "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+  },
+  "query": "pin original file hash canonical integer strings",
+  "top_object": "sha256-943a0080ea99d3239cf435ef9e5d9bfd64d2645e7d8052a0047077c8ba934618"
+}

@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+    "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+  },
+  "query": "Ethereum Improvement Proposals EIP-1559 JSON-RPC",
+  "top_object": "sha256-24992524ab6a40c56f8c4923f203401ad2ff022624e6b054be2b35ed41e2b382"
+}

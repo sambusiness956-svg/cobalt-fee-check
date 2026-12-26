@@ -1,0 +1,26 @@
+EPERM
+init 0
+build 0
+export 0
+image-verify 0
+mount 0
+fee search hits 5
+failure search hits 1
+procedure search hits 1
+source search hits 1
+negative retrieval control: zero hits
+fee-receipt-export 0
+fee-receipt-verify 0
+fee-receipt-cite 0
+failure-receipt-export 0
+failure-receipt-verify 0
+failure-receipt-cite 0
+procedure-receipt-export 0
+procedure-receipt-verify 0
+procedure-receipt-cite 0
+source-receipt-export 0
+source-receipt-verify 0
+source-receipt-cite 0
+tamper-rejected 1
+valid receipt from same image rejected for wrong question: wrong question
+SUCCESS d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270 sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1

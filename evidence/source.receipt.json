@@ -1,0 +1,112 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+    "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_1b7c58094bba4724923fc529",
+    "createdAt": "2026-12-25T21:24:47.929Z",
+    "imageId": "skills",
+    "byteSha256": "d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270",
+    "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1",
+    "query": "Ethereum Improvement Proposals EIP-1559 JSON-RPC",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 3,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "ethereum",
+              "phrase": false
+            },
+            {
+              "text": "improvement",
+              "phrase": false
+            },
+            {
+              "text": "proposals",
+              "phrase": false
+            },
+            {
+              "text": "eip-1559",
+              "phrase": false
+            },
+            {
+              "text": "json-rpc",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-773ca56028aa66cbf944a36cabc977cff7840e1d9e16d420f173dc2c77d4ba1f",
+      "hits": [
+        {
+          "objectId": "sha256-24992524ab6a40c56f8c4923f203401ad2ff022624e6b054be2b35ed41e2b382",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-6a324869bc911c1bca27a88036147fb2aad44ce967c973cb41c1f687254ee36e"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-773ca56028aa66cbf944a36cabc977cff7840e1d9e16d420f173dc2c77d4ba1f",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-24992524ab6a40c56f8c4923f203401ad2ff022624e6b054be2b35ed41e2b382",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-c857fcd8b6ca8059be6e3473f4b78294bbd9414d8f1325579bde18416d4e5b1d"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-24992524ab6a40c56f8c4923f203401ad2ff022624e6b054be2b35ed41e2b382",
+        "start": 0,
+        "end": 462
+      }
+    ]
+  }
+}

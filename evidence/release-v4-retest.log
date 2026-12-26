@@ -1,0 +1,31 @@
+EPERM
+init 0
+build 0
+export 0
+image-verify 0
+mount 0
+fee search hits 5
+fee matched frozen v3 top object sha256-c784e7aef6f5b3773cecd027b81751b1da404f031e00a12e11a0381efbc9f2a4
+failure search hits 1
+failure matched frozen v3 top object sha256-cb6d08f8955d62fc7604fadfcbd85f12e3e5ae92bf5daf3823d66c019d821049
+procedure search hits 1
+procedure matched frozen v3 top object sha256-943a0080ea99d3239cf435ef9e5d9bfd64d2645e7d8052a0047077c8ba934618
+source search hits 1
+source matched frozen v3 top object sha256-24992524ab6a40c56f8c4923f203401ad2ff022624e6b054be2b35ed41e2b382
+negative retrieval control: zero hits
+fee-receipt-export 0
+fee-receipt-verify 0
+fee-receipt-cite 0
+failure-receipt-export 0
+failure-receipt-verify 0
+failure-receipt-cite 0
+procedure-receipt-export 0
+procedure-receipt-verify 0
+procedure-receipt-cite 0
+source-receipt-export 0
+source-receipt-verify 0
+source-receipt-cite 0
+tamper-rejected 1
+valid receipt from same image rejected for wrong question: wrong question
+valid receipt rejected against wrong frozen object: wrong top evidence
+SUCCESS d26177d779fdf2dce5e487cc407c970a56ef256dc11a5a389f8cd8c3700ba270 sha256-e500ae175d0417f55510991a1cacac683ddcb0d9b47c6fb8ca6e9e62207b63b1

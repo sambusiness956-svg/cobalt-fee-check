@@ -1,0 +1,29 @@
+{
+  "input_sha256": "0ea1fe26fe7edbaf76ef9774951791afced16a7b0225511fa554c27821fbb6d2",
+  "results": [
+    {
+      "id": "TX-A",
+      "status": "success",
+      "execution_wei": "42000000000000",
+      "complete": true,
+      "total_wei": "48000000000000",
+      "native_ETH": "0.000048",
+      "usd": "0.120000"
+    },
+    {
+      "id": "TX-FAIL",
+      "status": "failed",
+      "execution_wei": "42000000000000",
+      "complete": true,
+      "total_wei": "42000000000000",
+      "native_ETH": "0.000042"
+    },
+    {
+      "id": "TX-UNKNOWN",
+      "status": "success",
+      "execution_wei": "1000",
+      "complete": false,
+      "reason": "missing additional fee classification"
+    }
+  ]
+}
