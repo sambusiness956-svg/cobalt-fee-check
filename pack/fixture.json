@@ -1,0 +1,5 @@
+[
+{"id":"TX-A","status":"success","gas_unit":"gas","price_unit":"wei/gas","fee_unit":"wei","gas_used":"21000","effective_gas_price":"2000000000","additional_mode":"separate","additional_wei":"6000000000000","reported_total_wei":"48000000000000","executed_at":"2026-01-02T10:00:00+00:00","quote":{"unit":"USD/ETH","price":"2500","asof":"2026-01-02T09:59:00+00:00"}},
+{"id":"TX-FAIL","status":"failed","gas_unit":"gas","price_unit":"wei/gas","fee_unit":"wei","gas_used":"21000","effective_gas_price":"2000000000","additional_mode":"separate","additional_wei":"0"},
+{"id":"TX-UNKNOWN","status":"success","gas_unit":"gas","price_unit":"wei/gas","fee_unit":"wei","gas_used":"100","effective_gas_price":"10","additional_mode":"unknown"}
+]

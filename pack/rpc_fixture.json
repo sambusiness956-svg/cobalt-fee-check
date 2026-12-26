@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "transactionHash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+    "gasUsed": "0xb4c8",
+    "effectiveGasPrice": "0x5a9c688d4",
+    "status": "0x1",
+    "type": "0x2"
+  }
+}
